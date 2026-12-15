@@ -910,7 +910,7 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
 .gold-text {
   background: linear-gradient(180deg, #FFF1C4 0%, #F2C75C 38%, #D59A2C 64%, #9A6A1C 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
-  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .55)) drop-shadow(0 0 22px rgba(233, 185, 73, .2));
+  filter: drop-shadow(0 0 18px rgba(233, 185, 73, .18));
 }
 .btn-gold {
   color: #1E1204;
@@ -1214,6 +1214,53 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
   .logo-row { flex-wrap: wrap; justify-content: center; max-width: 76px; }
   .module-art .lg { width: 30px; height: 30px; border-radius: 9px; }
 }
+
+/* Título principal: mais respiro entre linhas e letras */
+.hero h1 { font-size: clamp(28px, 3.5vw, 48px); font-weight: 700; line-height: 1.24; letter-spacing: .025em; word-spacing: .06em; color: #fff; }
+.hero h1 .gold-text { filter: none; }
+.h2 { line-height: 1.22; letter-spacing: .02em; }
+
+/* =========================================================
+   FUNDO DO HERO: CÉU ESTRELADO, PLANETA E ESTÁTUA (como nas capas)
+   ========================================================= */
+.hero-bg { background: radial-gradient(90% 80% at 78% 18%, #132B5C 0%, #0A1631 42%, var(--bg) 78%); }
+.hero-photo {
+  background: url("../img/estrelas.svg") repeat; background-size: 400px 400px;
+  opacity: .8; filter: none;
+}
+.hero-bg::before { z-index: 2; background: linear-gradient(90deg, rgba(9, 11, 16, .9) 0%, rgba(9, 11, 16, .55) 40%, rgba(9, 11, 16, 0) 70%); }
+.hero-bg::after { z-index: 3; }
+.hero-planet {
+  position: absolute; z-index: 1; top: -18%; right: -12%;
+  width: min(66vw, 980px); height: auto; opacity: .95;
+  animation: planet 14s ease-in-out infinite;
+}
+@keyframes planet { 0%, 100% { transform: translateY(0) rotate(0deg); filter: drop-shadow(0 0 40px rgba(90, 150, 255, .35)); } 50% { transform: translateY(12px) rotate(3deg); filter: drop-shadow(0 0 70px rgba(233, 185, 73, .3)); } }
+.hero-beam { z-index: 1; }
+
+.statue-glow {
+  position: absolute; left: 50%; top: 6%; width: 70%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 185, 73, .35), rgba(233, 185, 73, 0) 65%);
+  filter: blur(10px);
+}
+.hero-statue {
+  position: absolute; left: 50%; top: 0; width: 72%; height: auto; translate: -50% 0;
+  transform: scaleX(-1);
+  filter: drop-shadow(0 0 30px rgba(233, 185, 73, .3)) drop-shadow(0 30px 40px rgba(0, 0, 0, .6));
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent 98%);
+          mask-image: linear-gradient(180deg, #000 70%, transparent 98%);
+}
+.arch-laurel { top: 26%; width: 13%; }
+.arch-laurel.left { left: 4%; }
+.arch-laurel.right { right: 4%; }
+
+@media (max-width: 960px) {
+  .hero-planet { width: 112vw; top: auto; bottom: 16%; right: -30vw; opacity: 1; }
+  .hero-bg::before { background: linear-gradient(180deg, rgba(9, 11, 16, .55), rgba(9, 11, 16, .3) 60%, rgba(9, 11, 16, .1)); }
+}
+
+.site-header:not(.scrolled) { background: linear-gradient(180deg, rgba(9, 11, 16, .85), rgba(9, 11, 16, 0)); }
+.site-header:not(.scrolled) .nav a { text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
 
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
