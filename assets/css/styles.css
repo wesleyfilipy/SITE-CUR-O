@@ -1435,6 +1435,29 @@ input[type="range"]::-webkit-slider-thumb { width: 26px; height: 26px; margin-to
   .module p { padding: 6px 18px 18px; font-size: 14.5px; }
 }
 
+/* Influenciadores: audiência de 1 milhão, 100 mil e sem seguidores */
+.audience { margin: 0 0 26px; padding: 22px; border-radius: 20px; border: 1px solid var(--line); background: linear-gradient(160deg, rgba(16, 27, 50, .8), rgba(14, 12, 10, .85)); }
+.aud-title { font-family: var(--ff-display); font-weight: 800; font-size: clamp(20px, 2.1vw, 26px); line-height: 1.25; color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .8); }
+.aud-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+.aud-card { position: relative; display: grid; align-content: start; gap: 2px; padding: 18px 16px; border-radius: 16px; border: 1px solid var(--line-soft); background: rgba(9, 11, 16, .6); }
+.aud-ic { display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 8px; border-radius: 12px; background: rgba(233, 185, 73, .12); border: 1px solid rgba(233, 185, 73, .45); }
+.aud-ic svg { width: 22px; height: 22px; fill: none; stroke: var(--gold-cream); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.aud-num { white-space: nowrap; font-family: var(--ff-display); font-weight: 800; font-size: clamp(22px, 1.9vw, 28px); line-height: 1.05; color: var(--gold-cream); }
+.aud-unit { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gray); }
+.aud-card p { margin-top: 10px; font-size: 14.5px; line-height: 1.5; color: #D8DCE4; }
+.aud-zero { border-color: var(--gold-rich); background: linear-gradient(160deg, rgba(161, 30, 30, .55), rgba(60, 10, 10, .65)); }
+.aud-zero .aud-num { font-size: clamp(34px, 3.2vw, 44px); }
+.aud-tag { position: absolute; top: -12px; right: 12px; padding: 4px 10px; border-radius: 99px; background: linear-gradient(180deg, #FFE9A8, #E2A93A); color: #2A1804; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.aud-note { margin-top: 16px; font-size: 15.5px; line-height: 1.6; color: #D8DCE4; }
+.aud-note strong { color: var(--gold-cream); }
+@media (max-width: 600px) {
+  .audience { padding: 16px; }
+  .aud-grid { grid-template-columns: 1fr; gap: 16px; }
+  .aud-card { grid-template-columns: auto 1fr; column-gap: 14px; align-items: center; }
+  .aud-ic { grid-row: span 2; margin: 0; }
+  .aud-card p { grid-column: 1 / -1; margin-top: 8px; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
