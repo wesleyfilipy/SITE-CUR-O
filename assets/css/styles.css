@@ -1091,6 +1091,130 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
   .eyebrow { padding: 7px 18px; font-size: 10.5px; letter-spacing: .16em; }
 }
 
+/* =========================================================
+   LOGOTIPOS REAIS, ILUSTRAÇÕES DOS QUADROS E FAIXAS MAIORES
+   ========================================================= */
+.eyebrow { padding: 12px 38px; font-size: 14px; letter-spacing: .14em; clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 50%, calc(100% - 16px) 100%, 16px 100%, 0 50%); }
+.ribbon-tag { padding: 9px 28px; font-size: 13px; letter-spacing: .16em; }
+
+/* Selo de marca */
+.lg {
+  display: inline-grid; place-items: center; flex: none;
+  width: 44px; height: 44px; border-radius: 12px;
+  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, .7), inset 0 0 0 1px rgba(255, 255, 255, .08);
+}
+.lg svg { width: 58%; height: 58%; fill: #fff; stroke: none; }
+.lg-apple { background: linear-gradient(180deg, #2C2C30, #000); }
+.lg-android { background: #0E2A1B; }
+.lg-android svg { fill: #3DDC84; }
+.lg-appstore { background: linear-gradient(180deg, #19C7FF, #1D6CF2); }
+.lg-white { background: #fff; }
+.lg-facebook svg, .lg-pinterest svg, .lg-youtube svg { width: 66%; height: 66%; }
+.lg-facebook svg { fill: #0866FF; }
+.lg-pinterest svg { fill: #E60023; }
+.lg-youtube svg { fill: #FF0000; }
+.lg-meta svg { fill: #0866FF; width: 70%; height: 70%; }
+.lg-instagram { background: radial-gradient(circle at 30% 107%, #FDF497 0%, #FDF497 5%, #FD5949 45%, #D6249F 60%, #285AEB 90%); }
+.lg-tiktok { background: #010101; }
+.lg-tiktok svg { filter: drop-shadow(-1.4px -1px 0 #25F4EE) drop-shadow(1.4px 1px 0 #FE2C55); }
+.lg-js { background: #000; }
+.lg-js svg { fill: #F7DF1E; width: 72%; height: 72%; }
+.lg-react { background: #20232A; }
+.lg-react svg { fill: #61DAFB; }
+.lg-expo { background: #000; }
+.lg-studio { background: #073042; }
+.lg-studio svg { fill: #3DDC84; }
+.lg-xcode svg { fill: #147EFB; }
+.lg-icon { background: linear-gradient(180deg, #3A1A0C, #120808); box-shadow: inset 0 0 0 1px var(--gold-rich); }
+.lg-icon svg { fill: none; stroke: var(--gold-cream); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.lg-pair { display: flex; flex: none; }
+.lg-pair .lg + .lg { margin-left: -6px; }
+
+/* Hero */
+.hero-tags { gap: 12px 24px; font-size: 14.5px; color: #D8DCE4; }
+.hero-tags li::before { display: none; }
+.hero-tags li { gap: 8px; }
+.hero-tags .lg { width: 30px; height: 30px; border-radius: 9px; }
+.hero-tags .lg + .lg { margin-left: -4px; }
+.sb-logo { display: grid; place-items: center; flex: none; width: 34px; height: 34px; }
+.sb-logo svg { width: 28px; height: 28px; fill: #fff; }
+.sb-apple svg { width: 30px; height: 30px; }
+
+/* Assinaturas */
+.calc-ic, .tier-ic, .ex-ic {
+  display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; margin-bottom: 10px;
+  background: rgba(233, 185, 73, .12); border: 1px solid rgba(233, 185, 73, .45);
+}
+.calc-ic svg, .tier-ic svg, .ex-ic svg { width: 22px; height: 22px; fill: none; stroke: var(--gold-cream); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Influenciadores */
+.platforms { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; }
+.platforms p { margin-left: 6px; color: #D8DCE4; font-size: 15px; font-weight: 500; }
+.steps li { align-items: center; }
+.step-ill {
+  margin-left: auto; flex: none; width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center;
+  background: linear-gradient(160deg, rgba(161, 30, 30, .6), rgba(60, 10, 10, .7)); border: 1px solid rgba(233, 185, 73, .55);
+}
+.step-ill svg { width: 28px; height: 28px; fill: none; stroke: var(--gold-cream); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.example-eq { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin-top: 16px; font-size: 15px; }
+.ex-tile { flex: 1 1 130px; display: grid; justify-items: start; gap: 2px; padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: rgba(9, 11, 16, .6); }
+.example-eq .ex-tile b { font-family: var(--ff-display); font-size: 24px; line-height: 1.2; }
+.ex-tile small { color: var(--gray); font-size: 12.5px; line-height: 1.35; }
+.example-eq .ex-op { align-self: center; margin: 0; color: var(--gold-rich); font-size: 24px; font-weight: 700; }
+.example-eq .ex-ic { margin: 0 0 8px; }
+.ex-result { border-color: var(--gold-rich); background: linear-gradient(160deg, rgba(233, 185, 73, .16), rgba(9, 11, 16, .6)); }
+.example-eq .ex-result b { color: var(--gold-cream); }
+
+/* Anúncios */
+.ad-logos { position: relative; z-index: 1; display: flex; gap: 8px; margin: -52px 0 4px; }
+.ad-logos .lg { width: 52px; height: 52px; border-radius: 14px; border: 3px solid var(--surface-2); }
+.g-search .g-logo { width: 14px; height: 14px; fill: #4285F4; stroke: none; }
+.g-search .g-mag { margin-left: auto; }
+.fp-brands { margin-left: auto; display: flex; gap: 4px; }
+.fp-brands svg { width: 15px; height: 15px; }
+.fp-brands .fb { fill: #0866FF; }
+.fp-brands .ig { fill: #D6249F; }
+.tt-logo { position: absolute; top: 8px; left: 8px; width: 16px; height: 16px; fill: #fff; filter: drop-shadow(-1px -1px 0 #25F4EE) drop-shadow(1px 1px 0 #FE2C55); }
+.pin-logo { position: absolute; z-index: 2; top: 12px; right: 12px; width: 28px; height: 28px; fill: #E60023; background: #fff; border-radius: 50%; }
+
+/* Programação */
+.topic-grid .lg { width: 36px; height: 36px; border-radius: 10px; }
+.tools {
+  margin-top: 26px; padding: 22px 26px; border-radius: 18px; border: 1px solid var(--line);
+  background: rgba(14, 12, 10, .75); display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px;
+}
+.tools-title { font-family: var(--ff-display); font-weight: 700; font-size: 17px; color: var(--gold-cream); }
+.tools-list { display: flex; flex-wrap: wrap; gap: 14px 24px; }
+.tools-list li { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
+.tools-list .lg { width: 40px; height: 40px; border-radius: 11px; }
+
+/* Áreas com logotipos */
+.logo-row { display: flex; gap: 8px; }
+.module-art .lg { width: 52px; height: 52px; border-radius: 14px; }
+.module-art .lg svg { width: 58%; height: 58%; padding: 0; border-radius: 0; background: none; box-shadow: none; stroke: none; }
+.module-art .lg-facebook svg, .module-art .lg-pinterest svg, .module-art .lg-youtube svg, .module-art .lg-meta svg { width: 68%; height: 68%; }
+
+@media (max-width: 600px) {
+  .eyebrow { padding: 10px 28px; font-size: 12.5px; letter-spacing: .1em; }
+  .ribbon-tag { font-size: 12px; }
+  .hero-tags { font-size: 13.5px; gap: 10px 16px; }
+  .hero-tags .lg { width: 26px; height: 26px; }
+  .sb-logo { width: 26px; height: 26px; }
+  .sb-logo svg { width: 22px; height: 22px; }
+  .step-ill { width: 46px; height: 46px; border-radius: 13px; }
+  .step-ill svg { width: 22px; height: 22px; }
+  .example-eq .ex-op { display: none; }
+  .ex-tile { flex-basis: 100%; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; }
+  .ex-tile .ex-ic { grid-row: span 2; margin: 0; }
+  .module-art .lg { width: 42px; height: 42px; }
+  .logo-row { gap: 4px; }
+  .tools { padding: 18px; }
+}
+@media (max-width: 480px) {
+  .logo-row { flex-wrap: wrap; justify-content: center; max-width: 76px; }
+  .module-art .lg { width: 30px; height: 30px; border-radius: 9px; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
