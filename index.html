@@ -15,13 +15,18 @@
   <meta property="og:site_name" content="Legião Elite Empreendedora">
   <meta property="og:title" content="Legião Elite Empreendedora — Aprenda a criar. Aprenda a vender.">
   <meta property="og:description" content="Aprenda a desenvolver aplicativos iOS e Android, jogos e plataformas SaaS com IA e a divulgar seus produtos para usuários do mundo inteiro.">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/img/estatua.webp">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <script>document.documentElement.classList.add("js");</script>
@@ -66,56 +71,22 @@
       <path id="leaf" d="M0 0C3-3.5 8-4 11-2C8 1.5 3 2.5 0 0Z"/>
     </defs>
 
-    <!-- Brasão: coroa (elite), estrela (estratégia), circuito ascendente (tecnologia + crescimento), livro (conhecimento), louros (conquista) -->
-    <symbol id="crest" viewBox="0 0 120 140">
+    <!-- Ramo de louro (decoração) -->
+    <symbol id="laurel-branch" viewBox="0 38 58 100">
+      <path d="M54 134C30 126 12 104 11 78 10 64 12 52 16 44" fill="none" stroke="url(#g-gold)" stroke-width="1.8" stroke-linecap="round"/>
       <g fill="url(#g-gold)">
-        <path d="M46 14 48 5l6 5 6-7 6 7 6-5 2 9Z"/>
-        <circle cx="48" cy="4.5" r="1.6"/><circle cx="60" cy="2.6" r="1.8"/><circle cx="72" cy="4.5" r="1.6"/>
-      </g>
-      <g id="laurel">
-        <path d="M54 134C30 126 12 104 11 78 10 64 12 52 16 44" fill="none" stroke="url(#g-gold)" stroke-width="1.6" stroke-linecap="round"/>
-        <g fill="url(#g-gold)">
-          <use href="#leaf" transform="translate(44 131) rotate(165)"/>
-          <use href="#leaf" transform="translate(44 131) rotate(-125)"/>
-          <use href="#leaf" transform="translate(32 125) rotate(-180)"/>
-          <use href="#leaf" transform="translate(32 125) rotate(-110)"/>
-          <use href="#leaf" transform="translate(22 115) rotate(-160)"/>
-          <use href="#leaf" transform="translate(22 115) rotate(-90)"/>
-          <use href="#leaf" transform="translate(15 102) rotate(-143)"/>
-          <use href="#leaf" transform="translate(15 102) rotate(-73)"/>
-          <use href="#leaf" transform="translate(11 88) rotate(-131)"/>
-          <use href="#leaf" transform="translate(11 88) rotate(-61)"/>
-          <use href="#leaf" transform="translate(10 74) rotate(-123)"/>
-          <use href="#leaf" transform="translate(10 74) rotate(-53)"/>
-          <use href="#leaf" transform="translate(11 61) rotate(-115)"/>
-          <use href="#leaf" transform="translate(11 61) rotate(-45)"/>
-          <use href="#leaf" transform="translate(14 50) rotate(-107)"/>
-          <use href="#leaf" transform="translate(14 50) rotate(-37)"/>
-          <use href="#leaf" transform="translate(16 45) rotate(-72)"/>
-        </g>
-      </g>
-      <use href="#laurel" transform="matrix(-1 0 0 1 120 0)"/>
-      <path d="M52 134h16" stroke="url(#g-gold)" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="60" cy="134" r="2.6" fill="url(#g-gold)"/>
-      <path d="M60 16 94 26v38c0 30-14 50-34 62C40 114 26 94 26 64V26Z" fill="url(#g-shield)" stroke="url(#g-gold)" stroke-width="2.2" stroke-linejoin="round"/>
-      <path d="M60 22 88 30.5V64c0 26-12 43.5-28 54.5C44 107.5 32 90 32 64V30.5Z" fill="none" stroke="url(#g-gold)" stroke-width=".8" opacity=".55"/>
-      <path d="M60 31l1.23 3.3 3.53.15-2.76 2.2.94 3.4L60 38.1l-2.94 1.95.94-3.4-2.76-2.2 3.53-.15Z" fill="url(#g-gold)"/>
-      <g fill="none" stroke="url(#g-gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M38 70 48 60l8 6 16-18"/>
-        <path d="M64 48h8v8"/>
-        <path d="M38 70h-3M48 60v-5M56 66v4" stroke-width="1.2"/>
-      </g>
-      <g fill="url(#g-gold)"><circle cx="38" cy="70" r="2.3"/><circle cx="48" cy="60" r="2.3"/><circle cx="56" cy="66" r="2.3"/></g>
-      <path d="M38 80h44" stroke="url(#g-gold)" stroke-width=".9" opacity=".6"/>
-      <g stroke="url(#g-gold)" stroke-width="1.6" stroke-linejoin="round" fill="#0B1328">
-        <path d="M60 90c-7-4-16-4.5-22-2.5V103c6-2 15-1.5 22 2.5Z"/>
-        <path d="M60 90c7-4 16-4.5 22-2.5V103c-6-2-15-1.5-22 2.5Z"/>
-      </g>
-      <g stroke="url(#g-gold)" stroke-width=".8" fill="none" opacity=".75" stroke-linecap="round">
-        <path d="M42.5 92c4-1 8.5-.8 13 1M42.5 96c4-1 8.5-.8 13 1M42.5 100c4-1 8.5-.8 13 1"/>
-        <path d="M77.5 92c-4-1-8.5-.8-13 1M77.5 96c-4-1-8.5-.8-13 1M77.5 100c-4-1-8.5-.8-13 1"/>
+        <use href="#leaf" transform="translate(44 131) rotate(165)"/><use href="#leaf" transform="translate(44 131) rotate(-125)"/>
+        <use href="#leaf" transform="translate(32 125) rotate(-180)"/><use href="#leaf" transform="translate(32 125) rotate(-110)"/>
+        <use href="#leaf" transform="translate(22 115) rotate(-160)"/><use href="#leaf" transform="translate(22 115) rotate(-90)"/>
+        <use href="#leaf" transform="translate(15 102) rotate(-143)"/><use href="#leaf" transform="translate(15 102) rotate(-73)"/>
+        <use href="#leaf" transform="translate(11 88) rotate(-131)"/><use href="#leaf" transform="translate(11 88) rotate(-61)"/>
+        <use href="#leaf" transform="translate(10 74) rotate(-123)"/><use href="#leaf" transform="translate(10 74) rotate(-53)"/>
+        <use href="#leaf" transform="translate(11 61) rotate(-115)"/><use href="#leaf" transform="translate(11 61) rotate(-45)"/>
+        <use href="#leaf" transform="translate(14 50) rotate(-107)"/><use href="#leaf" transform="translate(14 50) rotate(-37)"/>
+        <use href="#leaf" transform="translate(16 45) rotate(-72)"/>
       </g>
     </symbol>
+
 
     <!-- Ícones (24x24, traço) -->
     <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5Z"/></symbol>
@@ -154,7 +125,7 @@
   <header class="site-header" id="topo">
     <div class="container header-inner">
       <a class="brand" href="#topo" aria-label="Legião Elite Empreendedora — início">
-        <svg class="brand-crest" aria-hidden="true"><use href="#crest"/></svg>
+        <img class="brand-crest" src="assets/img/brasao-leao-sm.webp" alt="" width="186" height="190">
         <span class="brand-text"><strong>LEGIÃO</strong><span>ELITE EMPREENDEDORA</span></span>
       </a>
       <nav class="nav" aria-label="Navegação principal">
@@ -162,7 +133,8 @@
         <a href="#assinaturas">Assinaturas</a>
         <a href="#divulgacao">Divulgação</a>
         <a href="#programacao">Programação</a>
-        <a href="#modulos">Módulos</a>
+        <a href="#publicacao">Publicação</a>
+        <a href="#aulas">Aulas</a>
         <a href="#faq">Dúvidas</a>
       </nav>
       <a class="btn btn-gold btn-sm" href="https://pay.cakto.com.br/m7dvguq_1412621" data-checkout>
@@ -176,6 +148,7 @@
     <!-- ===================== 3. HERO ===================== -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-bg" aria-hidden="true">
+        <div class="hero-photo"></div>
         <div class="hero-grid-lines"></div>
         <div class="hero-beam"></div>
         <div class="hero-orb orb-blue"></div>
@@ -185,7 +158,7 @@
       <div class="container hero-layout">
         <div class="hero-copy">
           <p class="seal-pill reveal">
-            <svg aria-hidden="true"><use href="#crest"/></svg>
+            <img src="assets/img/brasao-leao-sm.webp" alt="" width="186" height="190">
             Treinamento de desenvolvimento e marketing digital
           </p>
           <h1 id="hero-title" class="reveal">
@@ -207,60 +180,24 @@
         </div>
 
         <div class="hero-visual" aria-hidden="true">
-          <div class="laptop float-slow">
-            <div class="laptop-lid">
-              <div class="laptop-screen">
-                <div class="win-bar"><i></i><i></i><i></i><span>planos.tsx — Legião Studio</span></div>
-                <div class="laptop-ui">
-                  <div class="mini-code">
-                    <p><span class="c">// IA: gerar tela de planos</span></p>
-                    <p><span class="k">export function</span> <span class="f">Planos</span>() {</p>
-                    <p class="i1"><span class="k">const</span> [plano, set] = <span class="f">useState</span>(<span class="s">"pro"</span>);</p>
-                    <p class="i1"><span class="k">return</span> &lt;<span class="t">Card</span> plano={plano} /&gt;;</p>
-                    <p>}</p>
-                    <p>&nbsp;</p>
-                    <p><span class="c">$ build --all</span></p>
-                    <p><span class="ok">✓</span> iOS &nbsp;<span class="ok">✓</span> Android</p>
-                  </div>
-                  <div class="mini-ai">
-                    <div class="mini-ai-head"><svg><use href="#i-ai"/></svg>Assistente IA</div>
-                    <div class="bubble user">Crie a tela de planos do meu app</div>
-                    <div class="bubble bot">Pronto: 3 planos e botão de assinatura.</div>
-                    <div class="dots"><i></i><i></i><i></i></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="laptop-base"></div>
+          <div class="arch">
+            <img src="assets/img/estatua.webp" alt="" width="432" height="556" fetchpriority="high">
           </div>
+          <svg class="arch-laurel left"><use href="#laurel-branch"/></svg>
+          <svg class="arch-laurel right"><use href="#laurel-branch"/></svg>
 
-          <div class="phone hero-phone float">
-            <div class="screen home-screen">
-              <div class="status"><span>9:41</span><span class="st"><i></i><i></i></span></div>
-              <div class="widget">
-                <small>Seu app</small>
-                <strong>Publicado</strong>
-                <svg viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 26 C15 24 22 18 35 19 S55 9 68 11 S88 3 100 2" fill="none" stroke="#3478F6" stroke-width="2.4"/></svg>
-              </div>
-              <div class="app-grid">
-                <span class="ai-1"><svg><use href="#i-ai"/></svg></span>
-                <span class="ai-2"><svg><use href="#i-trend"/></svg></span>
-                <span class="ai-3"><svg><use href="#i-gamepad"/></svg></span>
-                <span class="ai-4"><svg><use href="#i-check"/></svg></span>
-                <span class="ai-5"><svg><use href="#i-layers"/></svg></span>
-                <span class="ai-6"><svg><use href="#i-play"/></svg></span>
-                <span class="ai-7"><svg><use href="#i-globe"/></svg></span>
-                <span class="ai-8"><svg><use href="#i-bag"/></svg></span>
-              </div>
-              <div class="dock"><span class="ai-2"></span><span class="ai-1"></span><span class="ai-5"></span><span class="ai-3"></span></div>
-            </div>
-          </div>
+          <figure class="poster poster-left float-delay">
+            <img src="assets/img/aulas/m4-publicando-app-store.webp" alt="" width="720" height="1080">
+          </figure>
+          <figure class="poster poster-right float">
+            <img src="assets/img/aulas/m4-publicando-google-play.webp" alt="" width="720" height="1097">
+          </figure>
 
-          <div class="store-badge badge-apple float-delay">
+          <div class="store-badge badge-apple float-slow">
             <svg viewBox="0 0 24 24" class="sb-icon"><rect width="24" height="24" rx="6" fill="#3478F6"/><path d="M9.2 16.8 13.6 8.6M14.8 16.8 10.4 8.6M7.3 14.2h9.4" stroke="#fff" stroke-width="1.7" stroke-linecap="round" fill="none"/></svg>
             <div><small>Publique na</small><strong>App Store</strong></div>
           </div>
-          <div class="store-badge badge-play float">
+          <div class="store-badge badge-play float-delay">
             <svg viewBox="0 0 24 24" class="sb-icon"><path d="M5 3.5 13.5 12 5 20.5Z" fill="#3478F6"/><path d="M5 3.5 16.6 9.2 13.5 12Z" fill="#32D74B"/><path d="M5 20.5 13.5 12l3.1 2.8Z" fill="#FF453A"/><path d="m16.6 9.2 3.2 1.8c.8.5.8 1.5 0 2l-3.2 1.8-3.1-2.8Z" fill="#FFC300"/></svg>
             <div><small>Publique no</small><strong>Google Play</strong></div>
           </div>
@@ -268,11 +205,11 @@
           <div class="seal">
             <svg viewBox="0 0 160 160" class="seal-ring">
               <defs><path id="seal-path" d="M80 80m-64 0a64 64 0 1 1 128 0a64 64 0 1 1-128 0"/></defs>
-              <circle cx="80" cy="80" r="76" fill="#0B1226" stroke="#D4AF65" stroke-width="1"/>
-              <circle cx="80" cy="80" r="52" fill="none" stroke="#D4AF65" stroke-width=".6" opacity=".5"/>
-              <text font-size="9.4" letter-spacing="1.4" fill="#D4AF65" font-family="Inter, sans-serif" font-weight="600"><textPath href="#seal-path" textLength="398" lengthAdjust="spacing">TREINAMENTO DE DESENVOLVIMENTO E MARKETING DIGITAL ✦</textPath></text>
+              <circle cx="80" cy="80" r="76" fill="#120A06" stroke="#E2B04A" stroke-width="1.2"/>
+              <circle cx="80" cy="80" r="52" fill="none" stroke="#E2B04A" stroke-width=".6" opacity=".5"/>
+              <text font-size="9.4" letter-spacing="1.4" fill="#E9C46A" font-family="Inter, sans-serif" font-weight="700"><textPath href="#seal-path" textLength="398" lengthAdjust="spacing">TREINAMENTO DE DESENVOLVIMENTO E MARKETING DIGITAL ✦</textPath></text>
             </svg>
-            <svg class="seal-crest"><use href="#crest"/></svg>
+            <img class="seal-crest" src="assets/img/brasao-leao-sm.webp" alt="" width="186" height="190">
           </div>
         </div>
       </div>
@@ -440,6 +377,17 @@
           </article>
         </div>
 
+        <div class="feature-cover reveal">
+          <figure class="cover-frame">
+            <img src="assets/img/capas/revenuecat.webp" alt="Capa da aula: conectando o RevenueCat para acompanhar assinaturas" width="640" height="360" loading="lazy">
+          </figure>
+          <div class="feature-copy">
+            <span class="ribbon-tag">Na prática</span>
+            <h3>Assinaturas dentro do seu app</h3>
+            <p>Aprenda a conectar o RevenueCat para configurar assinaturas, acompanhar a receita e monetizar seu aplicativo na App Store e no Google Play.</p>
+          </div>
+        </div>
+
         <div class="simulator reveal">
           <h3 class="sim-title">Faça sua própria simulação</h3>
           <div class="sim-controls">
@@ -484,25 +432,13 @@
           </div>
         </div>
 
-        <div class="creators-visual" aria-hidden="true">
-          <div class="vcard v1 reveal">
-            <svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMax slice" class="silhouette"><circle cx="45" cy="58" r="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><circle cx="45" cy="60" r="14"/><path d="M14 160c0-42 14-64 31-64s31 22 31 64Z"/></svg>
-            <span class="vtag">Influenciador</span>
-            <div class="vfoot"><span class="vava"></span><div><b>Review de app</b><small>Vídeo curto</small></div></div>
-            <span class="vplay"><svg><use href="#i-play"/></svg></span>
-          </div>
-          <div class="vcard v2 reveal">
-            <svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMax slice" class="silhouette"><circle cx="45" cy="58" r="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><circle cx="45" cy="60" r="14"/><path d="M14 160c0-42 14-64 31-64s31 22 31 64Z"/></svg>
-            <span class="vtag">Criador de conteúdo</span>
-            <div class="vfoot"><span class="vava"></span><div><b>Tutorial rápido</b><small>Vídeo curto</small></div></div>
-            <span class="vplay"><svg><use href="#i-play"/></svg></span>
-          </div>
-          <div class="vcard v3 reveal">
-            <svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMax slice" class="silhouette"><circle cx="45" cy="58" r="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><circle cx="45" cy="60" r="14"/><path d="M14 160c0-42 14-64 31-64s31 22 31 64Z"/></svg>
-            <span class="vtag">Clipador</span>
-            <div class="vfoot"><span class="vava"></span><div><b>Corte viral</b><small>Vídeo curto</small></div></div>
-            <span class="vplay"><svg><use href="#i-play"/></svg></span>
-          </div>
+        <div class="creators-visual">
+          <figure class="cover-frame reveal">
+            <img src="assets/img/capas/clipes-influenciadores.webp" srcset="assets/img/capas/clipes-influenciadores-640.webp 640w, assets/img/capas/clipes-influenciadores.webp 1200w" sizes="(max-width: 960px) 92vw, 560px" alt="Capa da aula: plataformas de clipes e influenciadores UGC para divulgar seus apps" width="1200" height="675" loading="lazy">
+          </figure>
+          <figure class="poster poster-creators reveal" aria-hidden="true">
+            <img src="assets/img/aulas/m5-clipadores-ugc.webp" alt="" width="720" height="1080" loading="lazy">
+          </figure>
           <div class="globe-chip"><svg><use href="#i-globe"/></svg>Campanhas no Brasil e no exterior</div>
         </div>
       </div>
@@ -661,6 +597,40 @@
       </div>
     </section>
 
+    <!-- ===================== PUBLICAÇÃO NAS LOJAS ===================== -->
+    <section class="section section-publish" id="publicacao" aria-labelledby="publish-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Do código à loja</span>
+          <h2 id="publish-title" class="h2">Publique na <span class="gold-text">App Store</span> e no <span class="gold-text">Google Play</span></h2>
+          <p class="lead">Gere o build de produção, prepare a ficha do aplicativo, envie para análise e acompanhe a aprovação nas duas lojas oficiais.</p>
+        </div>
+
+        <div class="publish-grid">
+          <figure class="cover-frame publish-main reveal">
+            <img src="assets/img/capas/publicando-app-store.webp" srcset="assets/img/capas/publicando-app-store-640.webp 640w, assets/img/capas/publicando-app-store.webp 1200w" sizes="(max-width: 960px) 92vw, 600px" alt="Capa da aula: convertendo o app para iOS e publicando na Apple App Store" width="1200" height="675" loading="lazy">
+            <figcaption><b>Apple App Store</b>Converter para iOS, configurar na Apple, publicar e acompanhar a aprovação.</figcaption>
+          </figure>
+          <figure class="cover-frame publish-main reveal">
+            <img src="assets/img/capas/publicando-google-play-1.webp" srcset="assets/img/capas/publicando-google-play-1-640.webp 640w, assets/img/capas/publicando-google-play-1.webp 1200w" sizes="(max-width: 960px) 92vw, 600px" alt="Capa da aula: publicando seu app na Google Play Store, parte 1" width="1200" height="675" loading="lazy">
+            <figcaption><b>Google Play</b>Imagens de demonstração, ficha do aplicativo, build de produção e envio para análise.</figcaption>
+          </figure>
+          <figure class="cover-frame reveal">
+            <img src="assets/img/capas/emulador-android-studio-640.webp" alt="Capa da aula: baixando e instalando o emulador e criando seu primeiro app" width="640" height="360" loading="lazy">
+            <figcaption><b>Emulador e primeiro app</b>Instalar o emulador, criar o projeto e testar.</figcaption>
+          </figure>
+          <figure class="cover-frame reveal">
+            <img src="assets/img/capas/google-play-android-studio-640.webp" alt="Capa da aula: publicando seu app na Google Play Store, parte 2" width="640" height="360" loading="lazy">
+            <figcaption><b>Testes e análise</b>Enviar o build, configurar testes e acompanhar a análise.</figcaption>
+          </figure>
+          <figure class="cover-frame reveal">
+            <img src="assets/img/capas/publicando-google-play-2-640.webp" alt="Capa da aula: publicando atualizações na Google Play Store" width="640" height="360" loading="lazy">
+            <figcaption><b>Atualizações</b>Publicar atualizações e manter seu app no ar.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== 9. JOGOS ===================== -->
     <section class="section section-games" id="jogos" aria-labelledby="games-title">
       <div class="container split">
@@ -814,28 +784,57 @@
       </div>
     </section>
 
-    <!-- ===================== 12. MÓDULOS ===================== -->
+    <!-- ===================== GALERIA DE AULAS ===================== -->
+    <section class="section section-gallery" id="aulas" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Por dentro da Legião</span>
+          <h2 id="gallery-title" class="h2">Conheça algumas <span class="gold-text">aulas</span></h2>
+          <p class="lead">Capas de aulas do treinamento. Toque em uma capa para ampliar.</p>
+        </div>
+      </div>
+      <div class="gallery-wrap">
+        <button class="gallery-nav prev" type="button" aria-label="Aulas anteriores" data-gallery-prev><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <ul class="gallery" data-gallery>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m2-desenvolvendo-apps-1080.webp"><img src="assets/img/aulas/m2-desenvolvendo-apps.webp" alt="Desenvolvendo aplicativos iOS e Android" width="720" height="1080" loading="lazy"><span>Desenvolvendo aplicativos iOS e Android</span></button></li>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m3-emulador-modelando-app-1080.webp"><img src="assets/img/aulas/m3-emulador-modelando-app.webp" alt="Instalando o emulador e modelando o app" width="720" height="1080" loading="lazy"><span>Instalando o emulador e modelando o app</span></button></li>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m3-revenuecat-assinaturas-1080.webp"><img src="assets/img/aulas/m3-revenuecat-assinaturas.webp" alt="Conectando o RevenueCat para acompanhar assinaturas" width="720" height="1097" loading="lazy"><span>RevenueCat e assinaturas</span></button></li>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m4-publicando-app-store-1080.webp"><img src="assets/img/aulas/m4-publicando-app-store.webp" alt="Convertendo o app para iOS e publicando na Apple App Store" width="720" height="1080" loading="lazy"><span>Publicando na Apple App Store</span></button></li>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m4-publicando-google-play-1080.webp"><img src="assets/img/aulas/m4-publicando-google-play.webp" alt="Publicando seu app na Google Play Store" width="720" height="1097" loading="lazy"><span>Publicando na Google Play Store</span></button></li>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m5-clipadores-ugc-1080.webp"><img src="assets/img/aulas/m5-clipadores-ugc.webp" alt="Plataforma para clipadores e influenciadores UGC" width="720" height="1080" loading="lazy"><span>Clipadores e influenciadores UGC</span></button></li>
+          <li><button type="button" class="lesson" data-full="assets/img/aulas/m6-google-ads-1080.webp"><img src="assets/img/aulas/m6-google-ads.webp" alt="Google Ads: divulgar o app e custo por download" width="720" height="1080" loading="lazy"><span>Google Ads e custo por download</span></button></li>
+        </ul>
+        <button class="gallery-nav next" type="button" aria-label="Próximas aulas" data-gallery-next><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Capa da aula ampliada">
+      <button type="button" class="lightbox-close" aria-label="Fechar" data-lightbox-close>×</button>
+      <img src="data:," alt="">
+    </dialog>
+
+    <!-- ===================== 12. ÁREAS ===================== -->
     <section class="section section-modules" id="modulos" aria-labelledby="modules-title">
       <div class="container">
         <div class="section-head center reveal">
           <span class="eyebrow">Grade do treinamento</span>
           <h2 id="modules-title" class="h2">O que você vai <span class="gold-text">aprender</span></h2>
-          <p class="lead">Doze módulos que conectam criação de produtos digitais, publicação e estratégias de divulgação e vendas.</p>
+          <p class="lead">Doze áreas que conectam criação de produtos digitais, publicação e estratégias de divulgação e vendas.</p>
         </div>
 
         <ol class="modules-grid">
-          <li class="module reveal"><div class="module-art"><span class="roman">I</span><svg aria-hidden="true"><use href="#i-compass"/></svg></div><small>Módulo 01</small><h3>Fundamentos do empreendedorismo digital</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">II</span><svg aria-hidden="true"><use href="#i-phone"/></svg></div><small>Módulo 02</small><h3>Desenvolvimento de aplicativos iOS e Android</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">III</span><svg aria-hidden="true"><use href="#i-ai"/></svg></div><small>Módulo 03</small><h3>Programação com inteligência artificial</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">IV</span><svg aria-hidden="true"><use href="#i-gamepad"/></svg></div><small>Módulo 04</small><h3>Criação de jogos</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">V</span><svg aria-hidden="true"><use href="#i-layers"/></svg></div><small>Módulo 05</small><h3>Desenvolvimento de SaaS</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">VI</span><svg aria-hidden="true"><use href="#i-api"/></svg></div><small>Módulo 06</small><h3>Integração com APIs e serviços</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">VII</span><svg aria-hidden="true"><use href="#i-upload"/></svg></div><small>Módulo 07</small><h3>Builds e publicação nas lojas</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">VIII</span><svg aria-hidden="true"><use href="#i-globe"/></svg></div><small>Módulo 08</small><h3>Influenciadores e clipadores internacionais</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">IX</span><svg aria-hidden="true"><use href="#i-search"/></svg></div><small>Módulo 09</small><h3>Google Ads e tráfego pago</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">X</span><svg aria-hidden="true"><use href="#i-megaphone"/></svg></div><small>Módulo 10</small><h3>Meta Ads, TikTok Ads e Pinterest Ads</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">XI</span><svg aria-hidden="true"><use href="#i-bag"/></svg></div><small>Módulo 11</small><h3>Marketing digital e produtos digitais</h3></li>
-          <li class="module reveal"><div class="module-art"><span class="roman">XII</span><svg aria-hidden="true"><use href="#i-trend"/></svg></div><small>Módulo 12</small><h3>Estratégias de vendas e crescimento</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-compass"/></svg></div><h3>Fundamentos do empreendedorismo digital</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Desenvolvimento de aplicativos iOS e Android</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-ai"/></svg></div><h3>Programação com inteligência artificial</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-gamepad"/></svg></div><h3>Criação de jogos</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-layers"/></svg></div><h3>Desenvolvimento de SaaS</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-api"/></svg></div><h3>Integração com APIs e serviços</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-upload"/></svg></div><h3>Builds e publicação nas lojas</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-globe"/></svg></div><h3>Influenciadores e clipadores internacionais</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-search"/></svg></div><h3>Google Ads e tráfego pago</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-megaphone"/></svg></div><h3>Meta Ads, TikTok Ads e Pinterest Ads</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-bag"/></svg></div><h3>Marketing digital e produtos digitais</h3></li>
+          <li class="module reveal"><div class="module-art"><svg aria-hidden="true"><use href="#i-trend"/></svg></div><h3>Estratégias de vendas e crescimento</h3></li>
         </ol>
 
         <div class="center-cta reveal">
@@ -869,13 +868,17 @@
     <section class="section section-offer" id="oferta" aria-labelledby="offer-title">
       <div class="container">
         <div class="offer reveal">
-          <div class="offer-crest" aria-hidden="true"><svg><use href="#crest"/></svg></div>
+          <div class="offer-crest" aria-hidden="true"><img src="assets/img/brasao-leao.webp" alt="" width="372" height="380" loading="lazy"></div>
           <span class="eyebrow">Inscrição</span>
-          <h2 id="offer-title" class="h2">Entre para a <span class="gold-text">Legião Elite Empreendedora</span></h2>
+          <div class="laurel-title">
+            <svg class="laurel left" aria-hidden="true"><use href="#laurel-branch"/></svg>
+            <h2 id="offer-title" class="h2">Entre para a <span class="gold-text">Legião Elite Empreendedora</span></h2>
+            <svg class="laurel right" aria-hidden="true"><use href="#laurel-branch"/></svg>
+          </div>
 
           <div class="offer-grid">
             <ul class="offer-list">
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Acesso aos 12 módulos do treinamento</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Acesso às 12 áreas do treinamento</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Desenvolvimento de aplicativos iOS e Android</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Programação com inteligência artificial</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Criação de jogos e plataformas SaaS</li>
@@ -968,7 +971,7 @@
     <div class="container">
       <div class="footer-top">
         <a class="brand brand-footer" href="#topo" aria-label="Legião Elite Empreendedora — voltar ao topo">
-          <svg class="brand-crest" aria-hidden="true"><use href="#crest"/></svg>
+          <img class="brand-crest" src="assets/img/brasao-leao-sm.webp" alt="" width="186" height="190" loading="lazy">
           <span class="brand-text"><strong>LEGIÃO</strong><span>ELITE EMPREENDEDORA</span></span>
         </a>
         <p class="footer-motto">Aprenda a criar. Aprenda a vender.<br>Construa seu próprio negócio digital.</p>

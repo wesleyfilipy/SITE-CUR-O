@@ -142,6 +142,36 @@
     updateSim();
   }
 
+  /* ---------- Galeria de aulas ---------- */
+  var gallery = document.querySelector("[data-gallery]");
+  if (gallery) {
+    var scrollGallery = function (dir) {
+      var item = gallery.querySelector("li");
+      var step = item ? item.getBoundingClientRect().width + 22 : 300;
+      gallery.scrollBy({ left: dir * step * 2, behavior: reduceMotion ? "auto" : "smooth" });
+    };
+    var prev = document.querySelector("[data-gallery-prev]");
+    var next = document.querySelector("[data-gallery-next]");
+    if (prev) prev.addEventListener("click", function () { scrollGallery(-1); });
+    if (next) next.addEventListener("click", function () { scrollGallery(1); });
+  }
+
+  var lightbox = document.getElementById("lightbox");
+  if (lightbox && typeof lightbox.showModal === "function") {
+    var lbImg = lightbox.querySelector("img");
+    document.querySelectorAll(".lesson[data-full]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var thumb = btn.querySelector("img");
+        lbImg.src = btn.getAttribute("data-full");
+        lbImg.alt = thumb ? thumb.alt : "";
+        lightbox.showModal();
+      });
+    });
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox || e.target.hasAttribute("data-lightbox-close")) lightbox.close();
+    });
+  }
+
   /* ---------- CTA fixo no celular ---------- */
   var sticky = document.getElementById("sticky-cta");
   var hero = document.querySelector(".hero");
