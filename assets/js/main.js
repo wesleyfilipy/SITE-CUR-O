@@ -142,18 +142,60 @@
     updateSim();
   }
 
-  /* ---------- Galeria de aulas ---------- */
+  /* ---------- Galeria de aulas (capa central em destaque) ---------- */
   var gallery = document.querySelector("[data-gallery]");
   if (gallery) {
-    var scrollGallery = function (dir) {
-      var item = gallery.querySelector("li");
-      var step = item ? item.getBoundingClientRect().width + 22 : 300;
-      gallery.scrollBy({ left: dir * step * 2, behavior: reduceMotion ? "auto" : "smooth" });
+    var items = Array.prototype.slice.call(gallery.querySelectorAll("li"));
+    var dotsWrap = document.querySelector("[data-gallery-dots]");
+    var dots = [];
+    var current = -1;
+
+    var centerOn = function (idx, smooth) {
+      var li = items[Math.max(0, Math.min(items.length - 1, idx))];
+      var left = li.offsetLeft - (gallery.clientWidth - li.offsetWidth) / 2;
+      gallery.scrollTo({ left: left, behavior: smooth && !reduceMotion ? "smooth" : "auto" });
     };
+    var setActive = function () {
+      var mid = gallery.scrollLeft + gallery.clientWidth / 2;
+      var best = 0, bestDist = Infinity;
+      items.forEach(function (li, i) {
+        var d = Math.abs(li.offsetLeft + li.offsetWidth / 2 - mid);
+        if (d < bestDist) { bestDist = d; best = i; }
+      });
+      if (best === current) return;
+      current = best;
+      items.forEach(function (li, i) { li.classList.toggle("is-active", i === best); });
+      dots.forEach(function (d, i) { d.setAttribute("aria-current", i === best ? "true" : "false"); });
+    };
+
+    if (dotsWrap) {
+      items.forEach(function (li, i) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.setAttribute("aria-label", "Aula " + (i + 1));
+        b.addEventListener("click", function () { centerOn(i, true); });
+        dotsWrap.appendChild(b);
+        dots.push(b);
+      });
+    }
+
+    var ticking = false;
+    gallery.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { setActive(); ticking = false; });
+    }, { passive: true });
+    window.addEventListener("resize", function () { centerOn(current, false); });
+
     var prev = document.querySelector("[data-gallery-prev]");
     var next = document.querySelector("[data-gallery-next]");
-    if (prev) prev.addEventListener("click", function () { scrollGallery(-1); });
-    if (next) next.addEventListener("click", function () { scrollGallery(1); });
+    if (prev) prev.addEventListener("click", function () { centerOn(current - 1, true); });
+    if (next) next.addEventListener("click", function () { centerOn(current + 1, true); });
+
+    var start = Math.floor(items.length / 2);
+    centerOn(start, false);
+    setActive();
+    window.addEventListener("load", function () { centerOn(start, false); setActive(); });
   }
 
   var lightbox = document.getElementById("lightbox");

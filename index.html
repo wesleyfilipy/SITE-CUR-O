@@ -60,7 +60,7 @@
   <div class="backdrop" aria-hidden="true">
     <div class="bd-sky"></div>
     <div class="bd-stars"></div>
-    <img class="bd-planet" src="assets/img/planeta.svg" alt="" width="800" height="800">
+    <img class="bd-planet" src="assets/img/globo.webp" alt="" width="1000" height="1000">
     <img class="bd-columns left" src="assets/img/colunas.svg" alt="" width="560" height="1000">
     <img class="bd-columns right" src="assets/img/colunas.svg" alt="" width="560" height="1000">
     <img class="bd-statue" src="assets/img/estatua-recorte.webp" alt="" width="458" height="585" loading="lazy">
@@ -425,18 +425,26 @@
         </div>
 
         <div class="simulator reveal">
-          <h3 class="sim-title">Faça sua própria simulação</h3>
+          <h3 class="sim-title"><span class="calc-ic"><svg aria-hidden="true"><use href="#i-trend"/></svg></span>Faça sua própria simulação</h3>
           <div class="sim-controls">
             <div class="sim-field">
-              <label for="sim-subs">Assinantes <output id="sim-subs-out" for="sim-subs">2.500</output></label>
+              <label for="sim-subs" class="sim-label"><svg aria-hidden="true"><use href="#i-users"/></svg>Assinantes</label>
+              <output id="sim-subs-out" for="sim-subs" class="sim-value">2.500</output>
               <input type="range" id="sim-subs" min="100" max="20000" step="100" value="2500">
+              <div class="sim-scale"><span>100</span><span>20.000</span></div>
             </div>
             <div class="sim-field">
-              <label for="sim-price">Preço mensal <output id="sim-price-out" for="sim-price">R$30</output></label>
+              <label for="sim-price" class="sim-label"><svg aria-hidden="true"><use href="#i-coin"/></svg>Preço mensal da assinatura</label>
+              <output id="sim-price-out" for="sim-price" class="sim-value">R$30</output>
               <input type="range" id="sim-price" min="5" max="100" step="1" value="30">
+              <div class="sim-scale"><span>R$5</span><span>R$100</span></div>
             </div>
           </div>
-          <p class="sim-result" aria-live="polite">Receita bruta mensal simulada: <strong id="sim-total">R$75.000</strong></p>
+          <div class="sim-result" aria-live="polite">
+            <span class="sim-result-label">Receita bruta mensal simulada</span>
+            <strong id="sim-total">R$75.000</strong>
+            <span class="sim-result-note">por mês, antes de taxas, custos e impostos</span>
+          </div>
         </div>
 
         <p class="disclaimer reveal" role="note">
@@ -846,7 +854,7 @@
         <div class="section-head center reveal">
           <span class="eyebrow">Por dentro da Legião</span>
           <h2 id="gallery-title" class="h2">Conheça algumas <span class="gold-text">aulas</span></h2>
-          <p class="lead">Capas de aulas do treinamento. Toque em uma capa para ampliar.</p>
+          <p class="lead gallery-lead">Veja as capas de algumas aulas do treinamento. <strong>Toque em uma capa para ampliar.</strong></p>
         </div>
       </div>
       <div class="gallery-wrap">
@@ -862,6 +870,7 @@
         </ul>
         <button class="gallery-nav next" type="button" aria-label="Próximas aulas" data-gallery-next><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
+      <div class="gallery-dots" data-gallery-dots aria-label="Escolher aula"></div>
     </section>
 
     <dialog class="lightbox" id="lightbox" aria-label="Capa da aula ampliada">
