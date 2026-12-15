@@ -1262,6 +1262,33 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
 .site-header:not(.scrolled) { background: linear-gradient(180deg, rgba(9, 11, 16, .85), rgba(9, 11, 16, 0)); }
 .site-header:not(.scrolled) .nav a { text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
 
+/* Oferta: letras maiores e destaque do hambúrguer */
+.offer-list { gap: 14px; }
+.offer-list li { font-size: 18px; }
+.offer-list svg { width: 26px; height: 26px; padding: 5px; }
+.price-old { font-size: 21px; }
+.price-label { font-size: 17px; }
+.price-now { font-size: clamp(76px, 10vw, 112px); }
+.price-burger {
+  display: flex; align-items: center; gap: 14px; margin: 6px 0 14px; padding: 14px 18px; text-align: left;
+  border-radius: 16px; border: 1px solid var(--gold-rich);
+  background: linear-gradient(135deg, rgba(161, 30, 30, .55), rgba(60, 10, 10, .6));
+  font-size: 18px; line-height: 1.4; color: #fff;
+}
+.price-burger strong { color: var(--gold-cream); }
+.burger-ic { flex: none; display: grid; place-items: center; width: 50px; height: 50px; border-radius: 14px; background: linear-gradient(180deg, #FFE9A8, #E2A93A); }
+.burger-ic svg { width: 30px; height: 30px; fill: none; stroke: #4A2A06; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.price-installments { font-size: 18px; color: #D8DCE4; line-height: 1.5; }
+.price-installments-nojuros { font-size: 20px; }
+.price-foot { font-size: 15px; }
+.price-foot svg { width: 18px; height: 18px; }
+@media (max-width: 600px) {
+  .offer-list li { font-size: 16.5px; }
+  .price-burger { font-size: 16px; padding: 12px 14px; gap: 12px; }
+  .burger-ic { width: 44px; height: 44px; }
+  .price-installments { font-size: 16.5px; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
