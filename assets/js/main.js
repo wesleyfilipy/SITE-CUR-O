@@ -176,6 +176,11 @@
   var sticky = document.getElementById("sticky-cta");
   var hero = document.querySelector(".hero");
   var offer = document.getElementById("oferta");
+  if (hero && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (e) {
+      document.body.classList.toggle("past-hero", !e[0].isIntersecting);
+    }, { rootMargin: "-35% 0px 0px 0px" }).observe(hero);
+  }
   if (sticky && hero && "IntersectionObserver" in window) {
     var heroVisible = true;
     var offerVisible = false;

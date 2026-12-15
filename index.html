@@ -56,6 +56,18 @@
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
+  <!-- Fundo do site inteiro: céu, planeta, colunas romanas e estátua -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="bd-sky"></div>
+    <div class="bd-stars"></div>
+    <img class="bd-planet" src="assets/img/planeta.svg" alt="" width="800" height="800">
+    <img class="bd-columns left" src="assets/img/colunas.svg" alt="" width="560" height="1000">
+    <img class="bd-columns right" src="assets/img/colunas.svg" alt="" width="560" height="1000">
+    <img class="bd-statue" src="assets/img/estatua-recorte.webp" alt="" width="458" height="585" loading="lazy">
+    <div class="bd-horizon"></div>
+    <div class="bd-dim"></div>
+  </div>
+
   <!-- ===================== SVG SPRITE ===================== -->
   <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
     <defs>
@@ -174,8 +186,6 @@
     <!-- ===================== 3. HERO ===================== -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-bg" aria-hidden="true">
-        <div class="hero-photo"></div>
-        <img class="hero-planet" src="assets/img/planeta.svg" alt="" width="800" height="800">
         <div class="hero-grid-lines"></div>
         <div class="hero-beam"></div>
         <div class="hero-orb orb-blue"></div>

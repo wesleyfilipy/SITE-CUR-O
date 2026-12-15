@@ -1289,6 +1289,65 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
   .price-installments { font-size: 16.5px; }
 }
 
+/* =========================================================
+   FUNDO DO SITE INTEIRO (fixo): céu, planeta, colunas e estátua
+   ========================================================= */
+.backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.bd-sky {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(70% 55% at 75% 10%, #1A3A7A 0%, rgba(20, 45, 100, 0) 70%),
+    radial-gradient(90% 45% at 50% 110%, rgba(214, 150, 50, .45) 0%, rgba(120, 70, 20, .18) 45%, rgba(0, 0, 0, 0) 75%),
+    linear-gradient(180deg, #0A1636 0%, #0A1229 45%, #120D10 85%, #1A1008 100%);
+}
+.bd-stars { position: absolute; inset: 0; background: url("../img/estrelas.svg") repeat; background-size: 400px 400px; opacity: .85; }
+.bd-planet {
+  position: absolute; top: -16vh; right: -10vw; width: min(64vw, 960px); height: auto;
+  animation: planet 16s ease-in-out infinite; transition: opacity .8s, transform .8s;
+}
+.bd-columns {
+  position: absolute; bottom: 0; height: 100vh; width: auto; max-width: 30vw; object-fit: cover; object-position: left;
+  opacity: .5;
+  -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent 100%);
+          mask-image: linear-gradient(90deg, #000 30%, transparent 100%);
+}
+.bd-columns.left { left: 0; }
+.bd-columns.right { right: 0; transform: scaleX(-1); }
+.bd-statue {
+  position: absolute; left: -2vw; bottom: 0; width: min(34vw, 520px); height: auto;
+  opacity: 0; transition: opacity 1s;
+  filter: drop-shadow(0 0 40px rgba(233, 185, 73, .35));
+  -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 98%);
+          mask-image: linear-gradient(180deg, #000 60%, transparent 98%);
+}
+.bd-horizon { position: absolute; left: 0; right: 0; bottom: 0; height: 30vh; background: linear-gradient(180deg, transparent, rgba(30, 18, 6, .55)); }
+.bd-dim { position: absolute; inset: 0; background: rgba(6, 8, 14, .55); opacity: 0; transition: opacity .8s; }
+
+/* Depois do topo: escurece um pouco o fundo para leitura e mostra a estátua */
+.past-hero .bd-dim { opacity: 1; }
+.past-hero .bd-statue { opacity: .28; }
+.past-hero .bd-planet { opacity: .7; }
+
+/* Seções transparentes para o fundo aparecer */
+.hero-bg { background: none; }
+.hero-bg::after { display: none; }
+.hero-bg::before { background: linear-gradient(90deg, rgba(6, 9, 18, .82) 0%, rgba(6, 9, 18, .45) 42%, rgba(6, 9, 18, 0) 70%); }
+.hero-grid-lines { opacity: .5; }
+.section-code { background: linear-gradient(180deg, transparent, rgba(8, 14, 32, .55) 50%, transparent); }
+.code-bg { opacity: .6; }
+.section-publish { background: linear-gradient(180deg, transparent, rgba(20, 12, 6, .5) 50%, transparent); }
+.section-subs { background: linear-gradient(180deg, transparent, rgba(16, 27, 50, .35) 40%, transparent); }
+.section-imagine, .section-gallery, .section-offer { background-color: transparent; }
+.site-footer { background: linear-gradient(180deg, rgba(11, 15, 26, .92), #07090D); }
+
+@media (max-width: 960px) {
+  .bd-planet { width: 130vw; top: 8vh; right: -55vw; }
+  .bd-columns { max-width: 34vw; opacity: .45; }
+  .bd-statue { width: 60vw; left: -10vw; }
+  .past-hero .bd-statue { opacity: .18; }
+  .past-hero .bd-planet { opacity: .8; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
