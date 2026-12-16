@@ -1524,6 +1524,31 @@ input[type="range"]::-webkit-slider-thumb { width: 26px; height: 26px; margin-to
   .bd-dim { background: rgba(6, 8, 14, .38); }
 }
 
+/* Ideias de apps: espaço para os celulares não cobrirem o título */
+.ideas-head { margin-bottom: 96px; }
+@media (max-width: 960px) { .ideas-head { margin-bottom: 24px; } }
+
+/* "Faça as contas" (influenciadores) em letras grandes */
+.math { margin-bottom: 22px; padding: 20px; border-radius: 18px; border: 1px solid var(--gold-rich); background: linear-gradient(150deg, rgba(161, 30, 30, .5), rgba(40, 8, 8, .6)); }
+.math-title { font-family: var(--ff-display); font-weight: 800; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.2; color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .8); }
+.math-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 16px; }
+.math-step { display: grid; padding: 10px 12px; border-radius: 12px; background: rgba(9, 11, 16, .6); border: 1px solid var(--line); line-height: 1.15; }
+.math-step b { font-family: var(--ff-display); font-weight: 800; font-size: clamp(22px, 2.2vw, 28px); color: var(--gold-cream); white-space: nowrap; }
+.math-step small { font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--gray); }
+.math-op { font-size: 24px; font-weight: 800; color: var(--gold-rich); }
+.math-total { border-color: var(--gold-rich); background: linear-gradient(180deg, rgba(233, 185, 73, .2), rgba(9, 11, 16, .6)); }
+.math-total b { font-size: clamp(26px, 2.8vw, 34px); background: linear-gradient(180deg, #FFF1C4, #F2C75C 45%, #D59A2C); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.math-also { margin-top: 16px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.5; color: #fff; }
+.math-also strong { color: var(--gold-cream); }
+.math-note { margin-top: 10px; font-size: 13px; color: #C9B9A0; }
+.aud-title { margin-top: 6px; }
+@media (max-width: 600px) {
+  .math { padding: 16px; }
+  .math-row { gap: 6px; }
+  .math-step { padding: 8px 10px; }
+  .math-op { font-size: 18px; }
+}
+
 /* Rodapé só com links institucionais */
 .footer-cols { grid-template-columns: 1fr; }
 .footer-cols nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; }
