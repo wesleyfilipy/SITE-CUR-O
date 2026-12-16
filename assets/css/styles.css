@@ -1266,7 +1266,8 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
 .offer-list { gap: 14px; }
 .offer-list li { font-size: 18px; }
 .offer-list svg { width: 26px; height: 26px; padding: 5px; }
-.price-old { font-size: 21px; }
+.price-old { font-size: clamp(26px, 3vw, 34px); font-weight: 600; color: #D8DCE4; line-height: 1.2; }
+.price-old s { font-family: var(--ff-display); font-weight: 800; color: #E4E7EE; text-decoration-thickness: 3px; }
 .price-label { font-size: 17px; }
 .price-now { font-size: clamp(76px, 10vw, 112px); }
 .price-burger {
