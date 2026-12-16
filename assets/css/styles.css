@@ -1562,3 +1562,16 @@ input[type="range"]::-webkit-slider-thumb { width: 26px; height: 26px; margin-to
   .js .reveal { opacity: 1; transform: none; }
   .js .ide .code-block .ln { opacity: 1; transform: none; }
 }
+
+/* ---------- VSL no topo ---------- */
+.vsl { position: relative; padding: 104px 0 8px; background: radial-gradient(90% 70% at 50% 0%, #2A1608 0%, var(--bg) 70%); }
+.vsl-inner { display: flex; justify-content: center; }
+.vsl-frame { width: 100%; max-width: 900px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line-strong); background: #000; box-shadow: 0 24px 70px rgba(0, 0, 0, .6), 0 0 0 6px rgba(212, 175, 101, .06); }
+.vsl + .hero { padding-top: 64px; }
+@media (max-width: 960px) {
+  .vsl { padding-top: 92px; }
+  .vsl + .hero { padding-top: 48px; }
+}
+@media (max-width: 480px) {
+  .vsl-frame { border-radius: 10px; }
+}
