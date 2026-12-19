@@ -28,7 +28,16 @@
   var checkoutUrl = buildCheckoutUrl();
   if (checkoutUrl) {
     document.querySelectorAll("[data-checkout]").forEach(function (a) {
-      a.href = checkoutUrl;
+      // Mantém parâmetros que o tracker da Cakto já tenha adicionado ao link
+      var next;
+      try {
+        next = new URL(checkoutUrl);
+        new URL(a.href).searchParams.forEach(function (value, key) {
+          if (!next.searchParams.has(key)) next.searchParams.set(key, value);
+        });
+        next = next.toString();
+      } catch (e) { next = checkoutUrl; }
+      a.href = next;
       a.rel = "noopener";
     });
   }
