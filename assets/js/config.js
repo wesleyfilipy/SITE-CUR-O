@@ -13,7 +13,7 @@ window.LEGIAO_CONFIG = {
   forwardTrackingParams: true,
 
   // Deixe "true" SOMENTE se o checkout estiver configurado com 12x SEM JUROS.
-  // Quando true, a oferta exibe "12x de R$28,92 sem juros".
+  // Quando true, a oferta exibe "12x de R$13,91 sem juros".
   showInstallmentNoInterest: false,
 
   // Dados exibidos no rodapé e nas páginas de Termos e Privacidade.
