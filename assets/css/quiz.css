@@ -223,3 +223,41 @@
   .btn-xl.qz-cta { padding-inline: 18px; font-size: 13px; letter-spacing: .08em; white-space: nowrap; }
   .qz-play { display: none; }
 }
+
+/* =========================================================
+   QUIZ AMPLIADO: caminhos, ferramentas e arsenal
+   ========================================================= */
+.qz-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.qz-tools li {
+  padding: 5px 11px; border-radius: 8px; font-size: 13px; font-weight: 600; color: var(--gold-light);
+  background: rgba(255, 255, 255, .04); border: 1px solid var(--line-soft);
+}
+
+.qz-alt { display: grid; gap: 8px; padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, .03); border: 1px solid var(--line-soft); }
+.qz-alt p { color: var(--gray); font-size: 14px; }
+.qz-alt ul { display: grid; gap: 6px; }
+.qz-alt li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: #E4E7EE; }
+.qz-alt svg, .qz-arsenal svg { width: 18px; height: 18px; flex: none; margin-top: 2px; fill: none; stroke: var(--gold); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+.qz-side ul { display: grid; gap: 4px; }
+.qz-side li { font-size: 14px; line-height: 1.4; color: #E4E7EE; padding-left: 14px; position: relative; }
+.qz-side li::before { content: ""; position: absolute; left: 0; top: .55em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+
+.qz-countries { display: flex; flex-wrap: wrap; gap: 8px; }
+.qz-countries li {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px;
+  font-size: 14.5px; font-weight: 600; background: rgba(212, 175, 101, .08); border: 1px solid var(--line);
+}
+.qz-countries svg { width: 16px; height: 16px; fill: none; stroke: var(--gold); stroke-width: 2; }
+
+.qz-path {
+  display: grid; gap: 8px; padding: clamp(18px, 4vw, 24px); border-radius: 18px;
+  background: linear-gradient(135deg, rgba(212, 175, 101, .16), rgba(212, 175, 101, .04));
+  border: 1px solid var(--line-strong);
+}
+.qz-path-name { font-size: clamp(21px, 4.4vw, 28px); color: var(--gold-light); }
+.qz-path p:not(.qz-eyebrow) { color: #E4E7EE; }
+
+.qz-arsenal { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+.qz-arsenal li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.4; color: #E4E7EE; }
+@media (max-width: 560px) { .qz-arsenal { grid-template-columns: 1fr; } }
