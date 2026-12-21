@@ -1270,6 +1270,8 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
 .price-old s { font-family: var(--ff-display); font-weight: 800; color: #E4E7EE; text-decoration-thickness: 3px; }
 .price-label { font-size: 17px; }
 .price-now { font-size: clamp(76px, 10vw, 112px); }
+.price-brl { color: var(--gray); font-size: 14px; line-height: 1.5; margin: 6px 0 4px; }
+.price-brl strong { color: #E4E7EE; font-weight: 600; }
 .price-burger {
   display: flex; align-items: center; gap: 14px; margin: 6px 0 14px; padding: 14px 18px; text-align: left;
   border-radius: 16px; border: 1px solid var(--gold-rich);
