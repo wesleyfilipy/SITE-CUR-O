@@ -20,7 +20,7 @@ window.LEGIAO_CONFIG = {
   producer: {
     name: "[Nome do produtor ou razão social]",
     document: "[CPF/CNPJ]",
-    email: "contato@seudominio.com.br",
+    email: "nutranutela1@gmail.com",
     city: "[Cidade/UF]"
   }
 };
