@@ -63,7 +63,7 @@
 .qz-note { color: var(--gray); font-size: 13px; line-height: 1.5; }
 
 /* Intro centralizada */
-.qz-step:has(.qz-crest) { text-align: center; justify-items: center; }
+.qz-step:has([data-start]) { text-align: center; justify-items: center; }
 .qz-perks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; }
 .qz-perks li {
   display: inline-flex; align-items: center; gap: 8px;

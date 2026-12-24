@@ -77,7 +77,7 @@
     },
     indeciso: {
       name: "Empreendedor Digital Completo",
-      text: "Você não precisa escolher agora. Na Legião você aprende os caminhos juntos: criar apps e SaaS com IA, anunciar para empresas e para o seu próprio negócio e vender produtos digitais. Na prática, você descobre qual rende mais para você.",
+      text: "Você não precisa escolher agora. No treinamento você aprende os caminhos juntos: criar apps e SaaS com IA, anunciar para empresas e para o seu próprio negócio e vender produtos digitais. Na prática, você descobre qual rende mais para você.",
       price: 30, unit: "assinantes", per: "por mês",
       phrase: function (n) { return brl.format(n) + " pessoas pagando uma assinatura de R$30 no seu app ou SaaS"; },
       alt: function (n) { return brl.format(n) + " assinantes de R$30 no seu app ou SaaS"; },
@@ -182,7 +182,7 @@
     {
       type: "q", key: "caminho",
       title: "Qual destes caminhos mais te atrai hoje?",
-      sub: "Não existe resposta errada: você aprende todos eles na Legião.",
+      sub: "Não existe resposta errada: você aprende todos eles no treinamento.",
       options: [
         { v: "app", label: "Criar meus próprios aplicativos, jogos ou SaaS com inteligência artificial" },
         { v: "servico", label: "Prestar serviço de tráfego pago para empresas e ganhar por cliente" },
@@ -456,7 +456,6 @@
   function renderIntro() {
     var tools = ["Claude Code", "Apps e SaaS", "Facebook Ads", "Google Ads", "TikTok Ads", "Pinterest Ads", "Influenciadores", "Produtos digitais"];
     var html = '' +
-      '<img class="qz-crest" src="assets/img/brasao-leao.webp" alt="" width="372" height="380">' +
       '<p class="qz-eyebrow">Teste gratuito · leva 1 minuto</p>' +
       '<h1 class="qz-title qz-title-xl">Qual é o seu caminho para <span class="gold-text">ganhar dinheiro no digital</span>?</h1>' +
       '<p class="qz-sub">Responda ' + TOTAL_Q + ' perguntas rápidas e descubra o seu perfil, qual caminho combina mais com você (criar apps e SaaS com IA, prestar serviço de tráfego pago para empresas, fazer o seu negócio crescer ou vender os seus próprios produtos digitais) e quanto ele poderia render.</p>' +
